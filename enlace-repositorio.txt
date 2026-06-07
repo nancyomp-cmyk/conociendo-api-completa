@@ -1,0 +1,33 @@
+=====================================================
+ENDPOINTS - API REST Conociendo.com
+Evidencia: GA7-220501096-AA5-EV03
+Aprendiz: Nancy Mosquera
+URL BASE: http://localhost:8081/api
+=====================================================
+
+REPOSITORIO: https://github.com/nancyomp-cmyk/conociendo-api-completa
+
+
+=====================================================
+
+
+--- MÓDULO AUTENTICACIÓN ---
+POST /api/auth/registro   → Registrar usuario
+POST /api/auth/login      → Iniciar sesión
+
+--- MÓDULO DESTINOS ---
+GET    /api/destinos        → Listar destinos activos
+GET    /api/destinos/{id}   → Ver destino por ID
+POST   /api/destinos        → Crear destino
+PUT    /api/destinos/{id}   → Actualizar destino
+DELETE /api/destinos/{id}   → Eliminar destino
+
+--- MÓDULO RESERVAS ---
+GET    /api/reservas                    → Listar todas
+GET    /api/reservas/{id}               → Ver reserva
+GET    /api/reservas/usuario/{email}    → Reservas por usuario
+POST   /api/reservas                    → Crear reserva
+PUT    /api/reservas/{id}/estado        → Actualizar estado
+DELETE /api/reservas/{id}              → Eliminar reserva
+
+=====================================================
